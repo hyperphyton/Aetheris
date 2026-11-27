@@ -1,0 +1,417 @@
+{
+  "KillAura": {
+    "enabled": true,
+    "keybind": "R",
+    "settings": {
+      "range": 4.2,
+      "aps": 12,
+      "fov": 360,
+      "mode": "Switch",
+      "cooldown116": false,
+      "rotations": true
+    }
+  },
+  "Criticals": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "mode": "Packet"
+    }
+  },
+  "Reach": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {
+      "distance": 5
+    }
+  },
+  "Velocity": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "horizontal": 0,
+      "vertical": 0
+    }
+  },
+  "AutoTotem": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {
+      "healthThreshold": 6
+    }
+  },
+  "CrystalAura": {
+    "enabled": true,
+    "keybind": "C",
+    "settings": {
+      "placeRange": 5,
+      "delay": 180,
+      "autoObsidian": true
+    }
+  },
+  "TriggerBot": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {
+      "delay": 90
+    }
+  },
+  "HitBoxes": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "expand": 0.45
+    }
+  },
+  "AimAssist": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {
+      "speed": 8,
+      "fov": 90
+    }
+  },
+  "AutoArmor": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {
+      "tier": "Netherite"
+    }
+  },
+  "BowAimbot": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "predict": true
+    }
+  },
+  "AntiBot": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "onlyHostile": true
+    }
+  },
+  "Flight": {
+    "enabled": false,
+    "keybind": "F",
+    "settings": {
+      "speed": 14,
+      "mode": "Vanilla"
+    }
+  },
+  "Speed": {
+    "enabled": false,
+    "keybind": "V",
+    "settings": {
+      "multiplier": 1.8,
+      "mode": "Strafe"
+    }
+  },
+  "Sprint": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {
+      "omni": true
+    }
+  },
+  "Jesus": {
+    "enabled": false,
+    "keybind": "J",
+    "settings": {
+      "mode": "Solid"
+    }
+  },
+  "NoFall": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "mode": "Packet"
+    }
+  },
+  "Step": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "height": 2
+    }
+  },
+  "Spider": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "climbSpeed": 6.5
+    }
+  },
+  "Phase": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "mode": "NoClip"
+    }
+  },
+  "HighJump": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "boost": 1.8
+    }
+  },
+  "LongJump": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "boost": 1.6
+    }
+  },
+  "SafeWalk": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "AutoWalk": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "ESP": {
+    "enabled": true,
+    "keybind": "E",
+    "settings": {
+      "mode": "Box3D+2D",
+      "healthBar": true
+    }
+  },
+  "Tracers": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "stem": "Feet"
+    }
+  },
+  "NameTags": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {
+      "distance": true,
+      "armor": true
+    }
+  },
+  "XRay": {
+    "enabled": false,
+    "keybind": "X",
+    "settings": {
+      "opacity": 0.14
+    }
+  },
+  "FullBright": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {
+      "gamma": 2.2
+    }
+  },
+  "ChestESP": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "tracers": false
+    }
+  },
+  "Freecam": {
+    "enabled": false,
+    "keybind": "U",
+    "settings": {
+      "speed": 16
+    }
+  },
+  "Chams": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "throughWalls": true
+    }
+  },
+  "NoHurtCam": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {}
+  },
+  "Trajectories": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "Breadcrumbs": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "length": 80
+    }
+  },
+  "ViewModel": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "fov": 80,
+      "scale": 1
+    }
+  },
+  "BlockESP": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "TargetHUD": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "FastBreak": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "speed": 3
+    }
+  },
+  "FastPlace": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "AutoEat": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "minHp": 12
+    }
+  },
+  "Scaffold": {
+    "enabled": false,
+    "keybind": "G",
+    "settings": {
+      "mode": "Normal"
+    }
+  },
+  "AntiHunger": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "Blink": {
+    "enabled": false,
+    "keybind": "B",
+    "settings": {}
+  },
+  "AutoRespawn": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "AirPlace": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "AntiVoid": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "minY": -2
+    }
+  },
+  "NoSlow": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "Nuker": {
+    "enabled": false,
+    "keybind": "N",
+    "settings": {
+      "radius": 2.5,
+      "rate": 8
+    }
+  },
+  "Timer": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "speed": 1.5
+    }
+  },
+  "TimeChanger": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "time": "Day"
+    }
+  },
+  "WeatherControl": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "type": "Clear"
+    }
+  },
+  "ChestStealer": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "range": 4
+    }
+  },
+  "AutoFarm": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "LiquidInteract": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "ArrayList": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {
+      "rainbow": false
+    }
+  },
+  "CoordsHUD": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {}
+  },
+  "BotSpawner": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {
+      "count": 6,
+      "aggression": "PvP",
+      "autoRespawnBots": true
+    }
+  },
+  "Panic": {
+    "enabled": false,
+    "keybind": "P",
+    "settings": {}
+  },
+  "FakeLag": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {
+      "latency": 220
+    }
+  },
+  "AutoGG": {
+    "enabled": false,
+    "keybind": null,
+    "settings": {}
+  },
+  "ClickSounds": {
+    "enabled": true,
+    "keybind": null,
+    "settings": {}
+  }
+}

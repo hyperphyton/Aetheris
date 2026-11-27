@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "aetheris",
+  "version": "${version}",
+  "name": "Aetheris 1.16.5 Utility Client",
+  "description": "Singleplayer & Bot PvP utility client for Minecraft 1.16.5 with 62 modules.",
+  "authors": [
+    "Aetheris"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.aetheris.AetherisClient"
+    ]
+  },
+  "mixins": [
+    "aetheris.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.11.0",
+    "fabric": "*",
+    "minecraft": "1.16.5"
+  }
+}
